@@ -1,3 +1,0 @@
-This is my first commit.
-hello git
-here we are
